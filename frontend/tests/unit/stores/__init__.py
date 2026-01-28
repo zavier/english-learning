@@ -1,0 +1,1 @@
+# Frontend stores tests package

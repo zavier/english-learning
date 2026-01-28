@@ -1,0 +1,50 @@
+# ========== Python ==========
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+.venv/
+ENV/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+*.egg
+*.manifest
+*.spec
+
+# ========== Vue/Node ==========
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# ========== IDE ==========
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# ========== Env ==========
+.env
+.env.local
+.env.*.local
+
+# ========== Database ==========
+*.db
+*.sqlite
+*.sqlite3
+
+# ========== Logs ==========
+*.log
+logs/
+
+# ========== Cache ==========
+.cache/
+.ruff_cache/
+.mypy_cache/
