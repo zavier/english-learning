@@ -143,7 +143,7 @@ async def get_weaknesses(current_user: User = Depends(get_current_user)):
 
 @router.get("/progress", response_model=ProgressResponse)
 async def get_progress(
-    range: str = Query("week", regex="^(week|month|all)$"),
+    range: str = Query("week", pattern="^(week|month|all)$"),
     current_user: User = Depends(get_current_user),
     db: AsyncSession = Depends(get_db)
 ):
